@@ -1,0 +1,91 @@
+{
+  "orders": [
+    {
+      "id": 1,
+      "client": "Test Client",
+      "location": "123 Test St, Test City",
+      "serviceType": "cleaning",
+      "description": "Test cleaning service",
+      "status": "completed",
+      "createdAt": "2025-10-17T05:29:02.028Z",
+      "updatedAt": "2025-10-17T05:29:58.795Z",
+      "assignedMasterId": 3,
+      "completedAt": "2025-10-17T05:29:58.795Z"
+    },
+    {
+      "id": 2,
+      "client": "Jane Smith",
+      "location": "456 Oak Ave, Brooklyn, NY",
+      "serviceType": "maintenance",
+      "description": "HVAC maintenance",
+      "status": "completed",
+      "createdAt": "2025-10-17T05:30:27.190Z",
+      "updatedAt": "2025-10-17T05:30:34.531Z",
+      "assignedMasterId": 2,
+      "completedAt": "2025-10-17T05:30:34.531Z"
+    }
+  ],
+  "masters": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "phone": "+1234567890",
+      "location": "456 Oak Ave, New York, NY",
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "rating": 4.8,
+      "totalOrders": 0,
+      "completedOrders": 0,
+      "isActive": true,
+      "skills": [
+        "cleaning",
+        "maintenance"
+      ],
+      "bio": "Experienced cleaning specialist with 5+ years",
+      "createdAt": "2025-10-17T05:29:27.188Z",
+      "updatedAt": "2025-10-17T05:29:27.188Z"
+    },
+    {
+      "id": 2,
+      "name": "Bob Smith",
+      "email": "bob@example.com",
+      "phone": "+1234567891",
+      "location": "789 Pine St, Brooklyn, NY",
+      "latitude": 40.6782,
+      "longitude": -73.9442,
+      "rating": 4.5,
+      "totalOrders": 1,
+      "completedOrders": 1,
+      "isActive": true,
+      "skills": [
+        "repair",
+        "installation"
+      ],
+      "bio": "Skilled repair technician specializing in electronics",
+      "createdAt": "2025-10-17T05:29:27.188Z",
+      "updatedAt": "2025-10-17T05:30:34.531Z"
+    },
+    {
+      "id": 3,
+      "name": "Carol Davis",
+      "email": "carol@example.com",
+      "phone": "+1234567892",
+      "location": "321 Elm St, Queens, NY",
+      "latitude": 40.7282,
+      "longitude": -73.7949,
+      "rating": 4.9,
+      "totalOrders": 1,
+      "completedOrders": 1,
+      "isActive": true,
+      "skills": [
+        "cleaning",
+        "inspection"
+      ],
+      "bio": "Professional cleaner with attention to detail",
+      "createdAt": "2025-10-17T05:29:27.188Z",
+      "updatedAt": "2025-10-17T05:29:58.795Z"
+    }
+  ],
+  "photos": []
+}
